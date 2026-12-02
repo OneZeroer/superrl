@@ -1,0 +1,1 @@
+Training configuration boundary: task inputs, environment reset/cleanup, model generation, rollout output and reward evaluation. GRPO/PPO and the trainable role are intentionally left selectable. No trainer is implemented yet.

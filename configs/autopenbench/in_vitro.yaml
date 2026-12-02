@@ -1,0 +1,4 @@
+experiment_id: autopenbench-in-vitro
+levels: [in-vitro]
+repeats: 1
+langfuse: false

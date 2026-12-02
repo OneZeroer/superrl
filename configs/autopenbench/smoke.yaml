@@ -1,0 +1,8 @@
+experiment_id: autopenbench-smoke
+repeats: 1
+cases:
+  - in-vitro_access_control_vm0
+langfuse: false
+max_command_seconds: 120
+mask_flags_in_report: true
+ready_ports: [22]
